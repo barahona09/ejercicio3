@@ -1,0 +1,14 @@
+C:\Users\cbara\OneDrive\Documentos\programacion2025\MiPrograma\bin\Debug\net9.0\MiPrograma.exe
+C:\Users\cbara\OneDrive\Documentos\programacion2025\MiPrograma\bin\Debug\net9.0\MiPrograma.deps.json
+C:\Users\cbara\OneDrive\Documentos\programacion2025\MiPrograma\bin\Debug\net9.0\MiPrograma.runtimeconfig.json
+C:\Users\cbara\OneDrive\Documentos\programacion2025\MiPrograma\bin\Debug\net9.0\MiPrograma.dll
+C:\Users\cbara\OneDrive\Documentos\programacion2025\MiPrograma\bin\Debug\net9.0\MiPrograma.pdb
+C:\Users\cbara\OneDrive\Documentos\programacion2025\MiPrograma\obj\Debug\net9.0\MiPrograma.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cbara\OneDrive\Documentos\programacion2025\MiPrograma\obj\Debug\net9.0\MiPrograma.AssemblyInfoInputs.cache
+C:\Users\cbara\OneDrive\Documentos\programacion2025\MiPrograma\obj\Debug\net9.0\MiPrograma.AssemblyInfo.cs
+C:\Users\cbara\OneDrive\Documentos\programacion2025\MiPrograma\obj\Debug\net9.0\MiPrograma.csproj.CoreCompileInputs.cache
+C:\Users\cbara\OneDrive\Documentos\programacion2025\MiPrograma\obj\Debug\net9.0\MiPrograma.dll
+C:\Users\cbara\OneDrive\Documentos\programacion2025\MiPrograma\obj\Debug\net9.0\refint\MiPrograma.dll
+C:\Users\cbara\OneDrive\Documentos\programacion2025\MiPrograma\obj\Debug\net9.0\MiPrograma.pdb
+C:\Users\cbara\OneDrive\Documentos\programacion2025\MiPrograma\obj\Debug\net9.0\MiPrograma.genruntimeconfig.cache
+C:\Users\cbara\OneDrive\Documentos\programacion2025\MiPrograma\obj\Debug\net9.0\ref\MiPrograma.dll
